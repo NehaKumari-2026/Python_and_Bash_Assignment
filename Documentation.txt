@@ -1,0 +1,46 @@
+PYTHON & BASH – DEVOPS ASSIGNMENT
+
+Name: Neha
+Course: DevOps
+
+OBJECTIVE:
+To practise Python programming concepts including conditionals, dictionaries, and file handling.
+
+TASK 1: GRADE CHECKER
+Description:
+This program takes a student's score as input and displays a grade based on the score.
+It uses if, elif and else conditions.
+
+Test Input: 95
+Output: Your Grade: A
+
+TASK 2: STUDENT GRADES
+Description:
+This program uses a dictionary to store student names and grades.
+It allows the user to add a new student, update an existing student's grade, and display all student grades.
+
+Test:
+Added student: Neha
+Grade: A
+Updated Rahul's grade: B
+
+TASK 3: WRITE TO A FILE
+Description:
+This program creates a text file named student.txt.
+It uses open() and write() functions to write student information into the file.
+
+Output: Data written successfully!
+
+TASK 4: READ FROM A FILE
+Description:
+This program opens student.txt in read mode.
+It uses read() to display the content stored in the file.
+
+Output:
+Name: Neha
+Course: DevOps
+Assignment: Python and Bash
+
+CONCLUSION:
+All four tasks were completed successfully.
+Python conditionals, dictionaries, and file handling concepts were practised.
